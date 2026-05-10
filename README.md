@@ -165,7 +165,7 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 
 | Agency | Specialization | Website |
 | --- | --- | --- |
-| Reclear | Developer Content Marketing & API Doc Strategy | [reclear.io](https://reclear.io) |
+| Reclear | Technical content, engineering blogs, and API documentation | [reclear.io](https://reclear.io) |
 | Draft.dev | Technical Content & Engineering Blogs | [draft.dev](https://draft.dev) |
 | EveryDeveloper | Developer Personas & DX Audits | [everydeveloper.com](https://everydeveloper.com) |
 
