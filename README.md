@@ -12,6 +12,7 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 - [The Gold Standards (Examples)](#gold-standards-examples)
 - [Specifications & Standards](#specifications-and-standards)
 - [Documentation Frameworks & Platforms](#documentation-frameworks-and-platforms)
+- [SDK & Snippet Generation](#sdk-and-snippet-generation)
 - [The DX Workflow (Utilities)](#dx-workflow-utilities)
 - [Discovery, Search & Localization](#discovery-search-and-localization)
 - [Learning Path: Master API Docs](#learning-path-master-api-docs)
@@ -73,6 +74,18 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 - [MkDocs](https://www.mkdocs.org/) - Fast and simple static site generator.
 - [Docsify](https://docsify.js.org/) - Lightweight generator without a build step.
 
+
+<a id="sdk-and-snippet-generation"></a>
+
+## SDK & Snippet Generation
+
+*Documentation is only as good as the code a developer can actually run.*
+
+- [Speakeasy](https://www.speakeasy.com/) - High-fidelity SDK generation (TS, Python, Go) that integrates into your docs.
+- [Fern](https://fernapi.com/) - End-to-end tool for generating both your documentation site and your SDKs from one definition.
+- [Liblab](https://liblab.com/) - Automated SDK pipeline with built-in security and validation.
+- [APIMatic](https://www.apimatic.io/) - Enterprise-grade SDK generation and developer experience portal.
+
 <a id="dx-workflow-utilities"></a>
 
 ## The DX Workflow (Utilities)
@@ -102,6 +115,12 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 - [Algolia DocSearch](https://docsearch.algolia.com/) - The gold standard for documentation search.
 - [Meilisearch](https://www.meilisearch.com/) - Lightning-fast, open-source search for docs.
 - [Typesense](https://typesense.org/) - Open-source alternative for instant search experiences.
+
+### API Clients (Testing & Exploration)
+
+- [Postman](https://www.postman.com/) - The ubiquitous client for API testing and collection-based docs.
+- [Insomnia](https://insomnia.rest/) - Open-source desktop client with a focus on simplicity and GraphQL support.
+- [Hoppscotch](https://hoppscotch.io/) - Lightweight, browser-based open-source API development tool.
 
 ### Internal Developer Portals (IDP)
 
