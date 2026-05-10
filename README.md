@@ -74,7 +74,6 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 - [MkDocs](https://www.mkdocs.org/) - Fast and simple static site generator.
 - [Docsify](https://docsify.js.org/) - Lightweight generator without a build step.
 
-
 <a id="sdk-and-snippet-generation"></a>
 
 ## SDK & Snippet Generation
