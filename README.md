@@ -73,6 +73,7 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 - [Redoc](https://github.com/Redocly/redoc) - Clean, customizable 3-column reference.
 - [MkDocs](https://www.mkdocs.org/) - Fast and simple static site generator.
 - [Docsify](https://docsify.js.org/) - Lightweight generator without a build step.
+- [Scalar](https://scalar.com/) - Modern, beautiful OpenAPI documentation with interactive API reference and testing capabilities.
 
 <a id="sdk-and-snippet-generation"></a>
 
