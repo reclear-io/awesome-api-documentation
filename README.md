@@ -42,6 +42,7 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 
 - [OpenAPI Specification](https://spec.openapis.org/oas/latest.html) - The standard for describing RESTful APIs.
 - [API Blueprint](https://apiblueprint.org/) - A high-level API design language.
+- [RAML](https://raml.org/) - RESTful API Modeling Language for designing and documenting APIs.
 
 ### Spec-First (Event-Driven/Other)
 
@@ -103,6 +104,7 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 - [OpenAPI Generator](https://openapi-generator.tech/) - Generate SDKs and samples from specs.
 - [Prism](https://github.com/stoplightio/prism) - Mock servers and contract testing from OpenAPI.
 - [Mermaid](https://mermaid.js.org/) - Diagrams-as-code for flowcharts and sequence diagrams.
+- [Bump.sh](https://bump.sh/) - CI/CD platform for API documentation versioning, deployment, and changelog automation.
 
 <a id="discovery-search-and-localization"></a>
 
