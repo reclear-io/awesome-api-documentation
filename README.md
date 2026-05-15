@@ -9,15 +9,15 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 
 ## Contents
 
-- [The Gold Standards (Examples)](#gold-standards-examples)
-- [Specifications & Standards](#specifications-and-standards)
-- [Documentation Frameworks & Platforms](#documentation-frameworks-and-platforms)
-- [SDK & Snippet Generation](#sdk-and-snippet-generation)
-- [The DX Workflow (Utilities)](#dx-workflow-utilities)
-- [Discovery, Search & Localization](#discovery-search-and-localization)
-- [Learning Path: Master API Docs](#learning-path-master-api-docs)
-- [Ecosystem & Services](#ecosystem-and-services)
 - [Contributing](#contributing)
+- [Discovery, Search & Localization](#discovery-search-and-localization)
+- [Documentation Frameworks & Platforms](#documentation-frameworks-and-platforms)
+- [Ecosystem & Services](#ecosystem-and-services)
+- [Learning Path: Master API Docs](#learning-path-master-api-docs)
+- [SDK & Snippet Generation](#sdk-and-snippet-generation)
+- [Specifications & Standards](#specifications-and-standards)
+- [The DX Workflow (Utilities)](#dx-workflow-utilities)
+- [The Gold Standards (Examples)](#gold-standards-examples)
 
 <a id="gold-standards-examples"></a>
 
@@ -27,9 +27,9 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 
 | Company | Layout Style | Why it's Awesome |
 | --- | --- | --- |
+| [Plaid](https://plaid.com/docs/api/) | Interactive | Best-in-class sandbox/test environment. |
 | [Stripe](https://docs.stripe.com/api) | 3-Column | The industry benchmark for interactivity. |
 | [Twilio](https://www.twilio.com/docs/usage/api) | Tutorial-First | Incredible copy-paste code samples. |
-| [Plaid](https://plaid.com/docs/api/) | Interactive | Best-in-class sandbox/test environment. |
 | [WorkOS](https://workos.com/docs/reference) | Visual-Led | Excellent use of diagrams for auth flows. |
 
 <a id="specifications-and-standards"></a>
@@ -167,9 +167,9 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 
 | Agency | Specialization | Website |
 | --- | --- | --- |
-| Reclear | Technical content, engineering blogs, and API documentation | [reclear.io](https://reclear.io) |
 | Draft.dev | Technical Content & Engineering Blogs | [draft.dev](https://draft.dev) |
 | EveryDeveloper | Developer Personas & DX Audits | [everydeveloper.com](https://everydeveloper.com) |
+| Reclear | Technical content, engineering blogs, and API documentation | [reclear.io](https://reclear.io) |
 
 <a id="contributing"></a>
 
