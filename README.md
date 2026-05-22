@@ -42,7 +42,6 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 
 - [API Blueprint](https://apiblueprint.org/) - A high-level API design language.
 - [OpenAPI Specification](https://spec.openapis.org/oas/latest.html) - The standard for describing RESTful APIs.
-- [RAML](https://raml.org/) - RESTful API Modeling Language for designing and documenting APIs.
 
 ### Spec-First (Event-Driven/Other)
 
