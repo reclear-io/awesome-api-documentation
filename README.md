@@ -71,6 +71,7 @@ A curated list of **excellent API documentation tooling, workflows, and best pra
 - [Docsify](https://docsify.js.org/) - Lightweight generator without a build step.
 - [Docusaurus](https://docusaurus.io/) - Powerful React-based docs-as-code framework.
 - [MkDocs](https://www.mkdocs.org/) - Fast and simple static site generator.
+- [PzzaDocs](https://docs.pzza.works/) - MDX docs-as-code framework for Next.js with search, localization and llms.txt output.
 - [Redoc](https://github.com/Redocly/redoc) - Clean, customizable 3-column reference.
 - [Scalar](https://scalar.com/) - Modern, beautiful OpenAPI documentation with interactive API reference and testing capabilities.
 - [Swagger UI](https://swagger.io/tools/swagger-ui/) - OpenAPI interactive reference renderer.
